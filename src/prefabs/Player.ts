@@ -65,7 +65,8 @@ export default class Player extends Phaser.GameObjects.Sprite {
 	private upKey: Phaser.Input.Keyboard.Key;
 	private spaceKey: Phaser.Input.Keyboard.Key;
 	public platforms: Phaser.GameObjects.GameObject[] = [];
-	public foodItems: FoodItem[] = [];
+	public foodItems: any[] = [];
+	public inputEnabled = true;
 
 	/* START-USER-CODE */
 
@@ -111,6 +112,8 @@ export default class Player extends Phaser.GameObjects.Sprite {
 	}
 
 	updatePlayer(time: number, delta: number) {
+
+		if (!this.inputEnabled) return;
 
 		this.leftDown = this.leftDown || this.isKeyDown(this.leftKey);
 		this.rightDown = this.rightDown || this.isKeyDown(this.rightKey);

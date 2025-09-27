@@ -7,6 +7,12 @@
                 "key": "animations"
             },
             {
+                "atlasURL": "assets/atlas/menu.json",
+                "textureURL": "assets/atlas/menu.png",
+                "type": "atlas",
+                "key": "menu"
+            },
+            {
                 "type": "multiatlas",
                 "url": "assets/atlas/player.json",
                 "path": "assets/atlas",
@@ -36,6 +42,7 @@
         "contentType": "phasereditor2d.pack.core.AssetContentType",
         "url": "https://phasereditor2d.com",
         "version": 2,
-        "showAllFilesInBlocks": false
+        "showAllFilesInBlocks": false,
+        "visible": true
     }
 }

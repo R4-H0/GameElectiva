@@ -1,0 +1,99 @@
+{
+    "id": "initial-screen-scene-id",
+    "sceneType": "SCENE",
+    "settings": {
+        "snapWidth": 40,
+        "snapHeight": 40,
+        "exportClass": true,
+        "autoImport": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "InitialScreen",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "Layer",
+            "id": "background-layer-id",
+            "label": "backgroundLayer",
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "background-image-id",
+                    "label": "background",
+                    "texture": {
+                        "key": "Volcano Level Set_Background - Layer 00"
+                    },
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "originX": 0,
+                    "originY": 0
+                }
+            ]
+        },
+        {
+            "type": "Layer",
+            "id": "ui-layer-id",
+            "label": "uiLayer",
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "titlePanel",
+                    "label": "titlePanel",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "panel_mid"
+                    },
+                    "x": 640,
+                    "y": 200,
+                    "scaleX": 1.5
+                },
+                {
+                    "type": "Text",
+                    "id": "title-text-id",
+                    "label": "title",
+                    "x": 640,
+                    "y": 200,
+                    "originX": 0.5,
+                    "originY": 0.5,
+                    "text": "DINO ADVENTURE"
+                },
+                {
+                    "type": "Image",
+                    "id": "play-button-id",
+                    "label": "playButton",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "play"
+                    },
+                    "x": 640,
+                    "y": 400,
+                    "scaleX": 2,
+                    "scaleY": 2
+                },
+                {
+                    "type": "Image",
+                    "id": "quit-button-id",
+                    "label": "quitButton",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "quit"
+                    },
+                    "x": 640,
+                    "y": 550,
+                    "scaleX": 2,
+                    "scaleY": 2
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

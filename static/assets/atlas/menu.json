@@ -1,0 +1,77 @@
+{
+  "frames": {
+    "play": {
+      "frame": { "x": 41,  "y": 20,  "w": 107, "h": 41 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 41 },
+      "sourceSize": { "w": 107, "h": 41 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "quit": {
+      "frame": { "x": 162, "y": 21,  "w": 106, "h": 55 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 55 },
+      "sourceSize": { "w": 106, "h": 55 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "menu": {
+      "frame": { "x": 283, "y": 22,  "w": 107, "h": 40 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 40 },
+      "sourceSize": { "w": 107, "h": 40 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "pause": {
+      "frame": { "x": 405, "y": 19,  "w": 121, "h": 48 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 121, "h": 48 },
+      "sourceSize": { "w": 121, "h": 48 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "level": {
+      "frame": { "x": 540, "y": 17,  "w": 123, "h": 46 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 123, "h": 46 },
+      "sourceSize": { "w": 123, "h": 46 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+
+    "panel_small": {
+      "frame": { "x": 487, "y": 75,  "w": 182, "h": 76 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 182, "h": 76 },
+      "sourceSize": { "w": 182, "h": 76 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "panel_mid": {
+      "frame": { "x": 38,  "y": 74,  "w": 202, "h": 129 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 202, "h": 129 },
+      "sourceSize": { "w": 202, "h": 129 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    },
+    "panel_large": {
+      "frame": { "x": 263, "y": 80,  "w": 189, "h": 126 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 189, "h": 126 },
+      "sourceSize": { "w": 189, "h": 126 },
+      "pivot": { "x": 0.5, "y": 0.5 }
+    }
+  },
+  "meta": {
+    "app": "Phaser Editor 2D - Asset Pack Editor",
+    "version": "1.2",
+    "image": "menu.png",
+    "format": "RGBA8888",
+    "size": { "w": 707, "h": 353 },
+    "scale": 1
+  }
+}

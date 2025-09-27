@@ -1,0 +1,197 @@
+{
+    "id": "level-select-scene-id",
+    "sceneType": "SCENE",
+    "settings": {
+        "snapWidth": 40,
+        "snapHeight": 40,
+        "exportClass": true,
+        "autoImport": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "LevelSelect",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "Layer",
+            "id": "background-layer-id",
+            "label": "backgroundLayer",
+            "components": [],
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "background-image-id",
+                    "label": "background",
+                    "texture": {
+                        "key": "Volcano Level Set_Background - Layer 00"
+                    },
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "originX": 0,
+                    "originY": 0,
+                    "list": []
+                }
+            ]
+        },
+        {
+            "type": "Layer",
+            "id": "ui-layer-id",
+            "label": "uiLayer",
+            "components": [],
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "back-button-id",
+                    "label": "backButton",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "quit"
+                    },
+                    "x": 100,
+                    "y": 100,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level1-button-id",
+                    "label": "level1Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 400,
+                    "y": 250,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level2-button-id",
+                    "label": "level2Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 640,
+                    "y": 250,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level3-button-id",
+                    "label": "level3Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 880,
+                    "y": 250,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level4-button-id",
+                    "label": "level4Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 400,
+                    "y": 350,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level5-button-id",
+                    "label": "level5Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 640,
+                    "y": 350,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level6-button-id",
+                    "label": "level6Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 880,
+                    "y": 350,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level7-button-id",
+                    "label": "level7Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 400,
+                    "y": 450,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level8-button-id",
+                    "label": "level8Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 640,
+                    "y": 450,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                },
+                {
+                    "type": "Image",
+                    "id": "level9-button-id",
+                    "label": "level9Button",
+                    "texture": {
+                        "key": "menu",
+                        "frame": "level"
+                    },
+                    "x": 880,
+                    "y": 450,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5,
+                    "list": []
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor 2D - Scene Editor",
+        "url": "https://phasereditor2d.com",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 3
+    },
+    "lists": []
+}

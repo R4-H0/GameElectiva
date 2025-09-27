@@ -2,6 +2,10 @@ import Phaser from "phaser";
 import Level from "./scenes/Level";
 import preloadAssetPackUrl from "../static/assets/preload-asset-pack.json";
 import Preload from "./scenes/Preload";
+import InitialScreen from "./scenes/InitialScreen";
+import LevelSelect from "./scenes/LevelSelect";
+import IntroLevel from "./scenes/IntroLevel";
+import JumpChallenge from "./scenes/JumpChallenge";
 
 class Boot extends Phaser.Scene {
 
@@ -38,7 +42,7 @@ window.addEventListener('load', function () {
 		input: {
 			activePointers: 2
 		},
-		scene: [Boot, Preload, Level]
+		scene: [Boot, Preload, InitialScreen, LevelSelect, IntroLevel, Level, JumpChallenge]
 	});
 
 	game.scene.start("Boot");
